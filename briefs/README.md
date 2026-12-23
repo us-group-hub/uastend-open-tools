@@ -2,5 +2,6 @@
 
 Автоматически синхронизируемые краткие разборы с прямыми ссылками на первоисточники [uastend.com](https://uastend.com/).
 
+- **2026-12-23** — [Финансовый бэкенд фрилансера: технический анализ трансграничных шлюзов](https://uastend.com/career/wise-ili-payoneer-chto-vygodnee-freelanceru-2027/) · [Markdown brief](./2026-12-23-wise-ili-payoneer-chto-vygodnee-freelanceru-2027.md)
 - **2026-12-23** — [Архитектурный надзор в эпоху ИИ-генерации: Технический кейс Solidgate](https://uastend.com/ai/solidgate-ai-powered-development-70-percent-code-analysis/) · [Markdown brief](./2026-12-23-solidgate-ai-powered-development-70-percent-code-analysis.md)
 - **2026-12-22** — [Спецификации Powerwall 3: анализ производительности и масштабируемости систем ESS](https://uastend.com/technologies/tesla-powerwall-3-production-specs-guide-2027/) · [Markdown brief](./2026-12-22-tesla-powerwall-3-production-specs-guide-2027.md)
