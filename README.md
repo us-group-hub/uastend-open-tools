@@ -48,3 +48,11 @@
 - **Открытый датасет тарифов (JSON):** [`data/ai-subscriptions-2026-ru.json`](data/ai-subscriptions-2026-ru.json) — актуальные цены ноября 2026 для ChatGPT Go/Plus/Pro, Claude Pro/Max/Ultra, Google AI Pro, Cursor X и GitHub Copilot.
 - **Полный разбор на сайте:** [Подписки на нейросети в конце 2026 года — uaStend.com](https://uastend.com/technologies/podpiski-na-nejroseti-2026-sravnenie-chatgpt-claude-gemini-cursor/)
 - **Каталог ИИ-промптов и калькулятор налогов фрилансера:** [Каталог промптов](https://uastend.com/ai-prompts-catalog/) · [Калькулятор ФОП/ЕС](https://uastend.com/freelance-tax-eu-calculator/)
+
+---
+
+<!-- XBYT-AUTO-BRIEFS:START -->
+## Свежие публикации uastend.com
+
+- **2026-12-22** — [Спецификации Powerwall 3: анализ производительности и масштабируемости систем ESS](https://uastend.com/technologies/tesla-powerwall-3-production-specs-guide-2027/) ([brief](briefs/2026-12-22-tesla-powerwall-3-production-specs-guide-2027.md))
+<!-- XBYT-AUTO-BRIEFS:END -->
