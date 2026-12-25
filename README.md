@@ -54,6 +54,7 @@
 <!-- XBYT-AUTO-BRIEFS:START -->
 ## Свежие публикации uastend.com
 
+- **2026-12-25** — [Справочник по транзакционным издержкам: архитектура и параметры платежных шлюзов](https://uastend.com/finance/wise-komissii-2027-mezhdunarodnyj-perevod/) ([brief](briefs/2026-12-25-wise-komissii-2027-mezhdunarodnyj-perevod.md))
 - **2026-12-25** — [Архитектура agx-mesh: кластеризация Apple Silicon через Thunderbolt-интерфейс](https://uastend.com/ai/macbook-llm-cluster-agx-mesh-review/) ([brief](briefs/2026-12-25-macbook-llm-cluster-agx-mesh-review.md))
 - **2026-12-24** — [Technical Overview: Spec-Driven Development Automation via Sber Open Source Stack](https://uastend.com/ai/sber-open-source-digest-api-flow-aef-lite/) ([brief](briefs/2026-12-24-sber-open-source-digest-api-flow-aef-lite.md))
 - **2026-12-24** — [Open-Source стек для фриланса 2027: Архитектура бесплатных ИИ-решений](https://uastend.com/ai/besplatnye-nejroseti-dlya-frilansera-2027/) ([brief](briefs/2026-12-24-besplatnye-nejroseti-dlya-frilansera-2027.md))
