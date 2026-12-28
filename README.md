@@ -54,6 +54,7 @@
 <!-- XBYT-AUTO-BRIEFS:START -->
 ## Свежие публикации uastend.com
 
+- **2026-12-28** — [Freelance-Economy-2027: Справочник по комиссиям и финансовым шлюзам для разработчиков](https://uastend.com/career/luchshiye-frilans-birzhi-2027-reyting-komissii/) ([brief](briefs/2026-12-28-luchshiye-frilans-birzhi-2027-reyting-komissii.md))
 - **2026-12-27** — [Архитектурный обзор ограничений и методов монетизации TikTok 2027](https://uastend.com/finance/monetizaciya-tiktok-2027-skolko-platyat-ukraina/) ([brief](briefs/2026-12-27-monetizaciya-tiktok-2027-skolko-platyat-ukraina.md))
 - **2026-12-27** — [Технический обзор экосистемы Maven Pet: Мониторинг биометрии и логика ИИ-анализа](https://uastend.com/tips/maven-pet-sensor-review-2027/) ([brief](briefs/2026-12-27-maven-pet-sensor-review-2027.md))
 - **2026-12-25** — [Справочник по транзакционным издержкам: архитектура и параметры платежных шлюзов](https://uastend.com/finance/wise-komissii-2027-mezhdunarodnyj-perevod/) ([brief](briefs/2026-12-25-wise-komissii-2027-mezhdunarodnyj-perevod.md))
