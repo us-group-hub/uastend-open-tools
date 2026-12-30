@@ -2,6 +2,7 @@
 
 Автоматически синхронизируемые краткие разборы с прямыми ссылками на первоисточники [uastend.com](https://uastend.com/).
 
+- **2026-12-30** — [Концепция Information Gain: Алгоритмический подход к SEO без внешних ссылок](https://uastend.com/seo/kak-poluchit-organicheskiy-trafik-bez-ssylok-2027/) · [Markdown brief](./2026-12-30-kak-poluchit-organicheskiy-trafik-bez-ssylok-2027.md)
 - **2026-12-30** — [Payoneer-Fees-2027: Техническая спецификация затрат для международных транзакций](https://uastend.com/finance/payoneer-komissii-2027-raschet-ukraina/) · [Markdown brief](./2026-12-30-payoneer-komissii-2027-raschet-ukraina.md)
 - **2026-12-29** — [Инфраструктура ИИ-агентов для автоматизации рабочих процессов независимых разработчиков](https://uastend.com/ai/kak-avtomatizirovat-rabotu-frilansera-s-pomoshchyu-ii/) · [Markdown brief](./2026-12-29-kak-avtomatizirovat-rabotu-frilansera-s-pomoshchyu-ii.md)
 - **2026-12-29** — [Архитектура системного вкуса: аналитический разбор рынка удаленных коммуникаций 2027](https://uastend.com/ai/perevodchik-operator-chata-agency-guide-2027/) · [Markdown brief](./2026-12-29-perevodchik-operator-chata-agency-guide-2027.md)
