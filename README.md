@@ -54,6 +54,7 @@
 <!-- XBYT-AUTO-BRIEFS:START -->
 ## Свежие публикации uastend.com
 
+- **2026-12-30** — [Payoneer-Fees-2027: Техническая спецификация затрат для международных транзакций](https://uastend.com/finance/payoneer-komissii-2027-raschet-ukraina/) ([brief](briefs/2026-12-30-payoneer-komissii-2027-raschet-ukraina.md))
 - **2026-12-29** — [Инфраструктура ИИ-агентов для автоматизации рабочих процессов независимых разработчиков](https://uastend.com/ai/kak-avtomatizirovat-rabotu-frilansera-s-pomoshchyu-ii/) ([brief](briefs/2026-12-29-kak-avtomatizirovat-rabotu-frilansera-s-pomoshchyu-ii.md))
 - **2026-12-29** — [Архитектура системного вкуса: аналитический разбор рынка удаленных коммуникаций 2027](https://uastend.com/ai/perevodchik-operator-chata-agency-guide-2027/) ([brief](briefs/2026-12-29-perevodchik-operator-chata-agency-guide-2027.md))
 - **2026-12-28** — [Payment-Ops 2027: Стандарты формирования инвойсов для глобальных технологических контрактов](https://uastend.com/career/kak-vystavit-invoice-inostrannomu-klientu-guide-2027/) ([brief](briefs/2026-12-28-kak-vystavit-invoice-inostrannomu-klientu-guide-2027.md))
