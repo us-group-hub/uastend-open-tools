@@ -54,6 +54,7 @@
 <!-- XBYT-AUTO-BRIEFS:START -->
 ## Свежие публикации uastend.com
 
+- **2026-12-31** — [Архитектурный анализ экосистем контента: инфраструктурный выбор для авторов на 2027 год](https://uastend.com/reviews/luchshie-blog-platformy-2027-rejting-sravnenie/) ([brief](briefs/2026-12-31-luchshie-blog-platformy-2027-rejting-sravnenie.md))
 - **2026-12-31** — [Влияние автономных ИИ-агентов на репозитории: аналитический срез метрик и пул-реквестов](https://uastend.com/tips/vibe-coding-2027-ai-orchestrators-guide/) ([brief](briefs/2026-12-31-vibe-coding-2027-ai-orchestrators-guide.md))
 - **2026-12-30** — [Концепция Information Gain: Алгоритмический подход к SEO без внешних ссылок](https://uastend.com/seo/kak-poluchit-organicheskiy-trafik-bez-ssylok-2027/) ([brief](briefs/2026-12-30-kak-poluchit-organicheskiy-trafik-bez-ssylok-2027.md))
 - **2026-12-30** — [Payoneer-Fees-2027: Техническая спецификация затрат для международных транзакций](https://uastend.com/finance/payoneer-komissii-2027-raschet-ukraina/) ([brief](briefs/2026-12-30-payoneer-komissii-2027-raschet-ukraina.md))
@@ -68,5 +69,4 @@
 - **2026-12-24** — [Technical Overview: Spec-Driven Development Automation via Sber Open Source Stack](https://uastend.com/ai/sber-open-source-digest-api-flow-aef-lite/) ([brief](briefs/2026-12-24-sber-open-source-digest-api-flow-aef-lite.md))
 - **2026-12-24** — [Open-Source стек для фриланса 2027: Архитектура бесплатных ИИ-решений](https://uastend.com/ai/besplatnye-nejroseti-dlya-frilansera-2027/) ([brief](briefs/2026-12-24-besplatnye-nejroseti-dlya-frilansera-2027.md))
 - **2026-12-23** — [Финансовый бэкенд фрилансера: технический анализ трансграничных шлюзов](https://uastend.com/career/wise-ili-payoneer-chto-vygodnee-freelanceru-2027/) ([brief](briefs/2026-12-23-wise-ili-payoneer-chto-vygodnee-freelanceru-2027.md))
-- **2026-12-23** — [Архитектурный надзор в эпоху ИИ-генерации: Технический кейс Solidgate](https://uastend.com/ai/solidgate-ai-powered-development-70-percent-code-analysis/) ([brief](briefs/2026-12-23-solidgate-ai-powered-development-70-percent-code-analysis.md))
 <!-- XBYT-AUTO-BRIEFS:END -->
