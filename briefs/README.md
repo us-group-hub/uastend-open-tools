@@ -2,6 +2,7 @@
 
 Автоматически синхронизируемые краткие разборы с прямыми ссылками на первоисточники [uastend.com](https://uastend.com/).
 
+- **2027-01-01** — [Технический обзор инфраструктуры RLHF и монетизации данных для разработчиков в 2027](https://uastend.com/career/realnyi-bystryi-zarabotok-v-internete-2027-bez-vlozheniy/) · [Markdown brief](./2027-01-01-realnyi-bystryi-zarabotok-v-internete-2027-bez-vlozheniy.md)
 - **2027-01-01** — [YouTube Ad Revenue Metrics 2027: технический анализ выплат за сто тысяч просмотров](https://uastend.com/finance/skolko-platit-youtube-za-100-tysyach-prosmotrov-2027/) · [Markdown brief](./2027-01-01-skolko-platit-youtube-za-100-tysyach-prosmotrov-2027.md)
 - **2026-12-31** — [Архитектурный анализ экосистем контента: инфраструктурный выбор для авторов на 2027 год](https://uastend.com/reviews/luchshie-blog-platformy-2027-rejting-sravnenie/) · [Markdown brief](./2026-12-31-luchshie-blog-platformy-2027-rejting-sravnenie.md)
 - **2026-12-31** — [Влияние автономных ИИ-агентов на репозитории: аналитический срез метрик и пул-реквестов](https://uastend.com/tips/vibe-coding-2027-ai-orchestrators-guide/) · [Markdown brief](./2026-12-31-vibe-coding-2027-ai-orchestrators-guide.md)
